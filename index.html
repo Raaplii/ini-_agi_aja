@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Rafli</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <style>
+        body {
+            background-color: #1e2638;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        .navbar {
+            background-color: #151b29 !important;
+            border-bottom: 1px solid #2d3748;
+        }
+        
+        .profile-card {
+            background-color: #2b3447;
+            border: 1px solid #3d475a;
+            border-radius: 15px;
+            overflow: hidden;
+            max-width: 400px;
+            width: 100%;
+        }
+        
+        .card-header-yellow {
+            background-color: #B3EBF2;
+            height: 120px;
+        }
+        
+        .avatar-container {
+            margin-top: -60px;
+        }
+        
+        .profile-avatar {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border: 4px solid #2b3447;
+        }
+        
+        .skill-badge {
+            background-color: #3d475a;
+            color: #a0aec0;
+            font-weight: 500;
+        }
+        
+        .btn-cyan {
+            background-color: #00d4ff;
+            color: #151b29;
+            font-weight: 600;
+        }
+
+        footer {
+            background-color: #151b29;
+            border-top: 1px solid #2d3748;
+            color: #a0aec0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-bootstrap-fill text-info"></i> Profile Rafli
+                <span class="badge bg-info text-dark rounded-pill">XII RPL</span>
+            </a>
+            <div class="d-flex">
+                <span class="navbar-text me-3"><i class="bi bi-house-door-fill"></i> Beranda</span>
+                <span class="navbar-text"><i class="bi bi-code-slash"></i> Portofolio</span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
+        <div class="profile-card shadow-lg">
+            <div class="card-header-yellow p-3 text-end">
+                <span class="badge bg-light text-dark fw-bold">Available for Hire</span>
+            </div>
+            
+            <div class="card-body text-center px-4 pb-5">
+                <div class="avatar-container mb-3">
+                    <img src="juun.jpg" alt="Profile" class="rounded-circle profile-avatar">
+                </div>
+                
+                <h4 class="fw-bold mb-1">Rafli</h4>
+                <h6 class="text-info fw-semibold mb-3">Junior Fullstack Developer</h6>
+                <p class="text-secondary" style="font-size: 0.9rem;">
+                    Siswa XII RPL yang berfokus pada pengembangan aplikasi web menggunakan teknologi modern. Memiliki pengalaman dalam HTML, CSS, JavaScript, dan PHP.
+                </p>
+                
+                <div class="d-flex flex-wrap justify-content-center gap-2 mb-4 mt-4">
+                    <span class="badge rounded-pill skill-badge px-3 py-2">HTML</span>
+                    <span class="badge rounded-pill skill-badge px-3 py-2">CSS</span>
+                    <span class="badge rounded-pill skill-badge px-3 py-2">JavaScript</span>
+                    <span class="badge rounded-pill skill-badge px-3 py-2">PHP</span>
+                </div>
+                
+                <div class="d-flex justify-content-center gap-3">
+                    <button class="btn btn-cyan rounded-pill px-4"><i class="bi bi-instagram"></i> <a href="https://www.instagram.com/rfnzlhm_" class="text-decoration-none text-dark">Kontak Saya</a></button>
+                    <button class="btn btn-outline-secondary rounded-pill px-4"><i class="bi bi-github"></i> <a href="https://github.com/Raaplii" class="text-decoration-none text-light">GitHub</a></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center py-3">
+        <div class="container">
+            <small>&copy; 2026 DevProfile. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
